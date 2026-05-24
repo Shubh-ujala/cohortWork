@@ -1,3 +1,4 @@
+import Button from "@/components/button";
 import Image from "next/image";
 
 export default async function Home() {
@@ -9,6 +10,7 @@ export default async function Home() {
     <div>
       Home page
       <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Asperiores repudiandae quos tempore iure eius explicabo nesciunt fugit? Sit ipsa earum quisquam impedit, vitae, explicabo ad accusantium aliquam, dicta aut repellendus.</p>
+      <Button/>
     </div>
   )
 }
