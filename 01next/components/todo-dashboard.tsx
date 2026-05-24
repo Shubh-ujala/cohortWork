@@ -137,7 +137,7 @@ export default function TodoDashboard() {
   const pendingCount = todos.length - completedCount;
 
   return (
-    <section className="rounded-[2rem] border border-white/10 bg-white/5 p-5 shadow-2xl shadow-cyan-950/30 backdrop-blur-xl sm:p-6">
+    <section className="border border-white/10 bg-white/5 p-5 shadow-2xl shadow-cyan-950/30 backdrop-blur-xl sm:p-6">
       <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
         <div className="space-y-3">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-cyan-300/80">
