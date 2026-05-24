@@ -1,6 +1,10 @@
 import Image from "next/image";
 
-export default function Home() {
+export default async function Home() {
+  const res = await fetch("https://api.freeapi.app/api/v1/public/randomusers?page=1&limit=10'");
+  const data = await res.json();
+  console.log(data);
+  
   return (
     <div>
       Home page
